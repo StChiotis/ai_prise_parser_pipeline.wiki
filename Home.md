@@ -1,6 +1,6 @@
 # Welcome to the AI Prise Parser Pipeline Wiki
 
-## 🚀 The Idea
+## The Idea
 **Automating daily chores with AI.**
 
 While exploring ideas to automate daily tasks I realized a significant gap existed in the data landscape.
@@ -17,7 +17,7 @@ This project serves as an **educational asset** and an open-source experiment, d
 
 ---
 
-## 📂 Repository Overview
+## Repository Overview
 This repository contains the code to:
 1.  **Extract** data from Dutch supermarket PDFs.
 2.  **Transform** it using GPT-4 Vision.
@@ -25,7 +25,7 @@ This repository contains the code to:
 
 ---
 
-## 🛠️ The Starter Pack
+## The Starter Pack
 You can replicate this project entirely for **€0** (excluding OpenAI API usage). We utilize industry-standard tools that are free for development.
 
 | Component | Tool | Description |
@@ -37,7 +37,7 @@ You can replicate this project entirely for **€0** (excluding OpenAI API usage
 
 ---
 
-## 🏗️ Architecture Decisions
+## Architecture Decisions
 ### Why this stack?
 *   **SQL Server**: This provides real-world experience with connection strings, schema management, and SQL dialects.
 *   **Python & VS Code**: The standard for modern data engineering.
