@@ -1,4 +1,4 @@
-# Welcome to the AI Prise Parser Pipeline Wiki 👉🏼 [Medium Article Link Here]()
+# Welcome to the AI Prise Parser Pipeline Wiki
 
 ## 🚀 The Idea
 **Automating daily chores with AI.**
